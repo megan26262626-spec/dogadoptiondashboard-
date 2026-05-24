@@ -1,0 +1,16 @@
+Dog Adoption Data Pipeline Summary
+==================================
+
+Raw records: 7768
+Processed dog records: 5776
+Cities: 22
+Shelters: 36
+Breeds: 51
+Available dogs: 5483
+Dogs with image: 5456
+
+Output files:
+- processed_dog_adoption_data.csv
+- city_summary.csv
+- shelter_summary.csv
+- breed_summary.csv
